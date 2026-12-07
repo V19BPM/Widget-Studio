@@ -58,7 +58,7 @@ fun Home(docs: MutableList<Doc>, onOpen: (Doc) -> Unit, onNew: () -> Unit) {
             }
             LazyColumn(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 items(docs) { d ->
-                    Card(Modifier.fillMaxWidth(), onClick = { onOpen(d) }) {
+                    Card(onClick = { onOpen(d) }, modifier = Modifier.fillMaxWidth()) {
                         Row(
                             Modifier.padding(16.dp).fillMaxWidth(),
                             verticalAlignment = Alignment.CenterVertically,
